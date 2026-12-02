@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: change to your real site URL
+Sitemap: https://twistedmug.github.io/vanamaali/sitemap.xml

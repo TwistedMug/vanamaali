@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<!--
+  Vanamaali By Lavanya — artist portfolio
+  Static site for GitHub Pages. No build step.
+  Edit content in:   js/config.js (links, IDs)   js/gallery-data.js (artwork)
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SEO ===== -->
+  <title>Vanamaali By Lavanya | Kerala Murals &amp; Indian Traditional Art in Katy, Texas</title>
+  <meta name="description" content="Vanamaali By Lavanya — Kerala mural paintings, mixed media and Indian traditional art by Lavanya Mugundhan. Commissioned murals and art classes for children in Katy, Texas.">
+  <meta name="keywords" content="Kerala mural, Indian traditional art, mixed media, art classes Katy TX, mural commission Houston, Lavanya Mugundhan, Vanamaali">
+  <meta name="author" content="Lavanya Mugundhan">
+  <meta name="theme-color" content="#0f5c4a">
+  <!-- TODO: change to your real site URL -->
+  <link rel="canonical" href="https://twistedmug.github.io/vanamaali/">
+
+  <!-- ===== Open Graph / social preview ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vanamaali By Lavanya">
+  <meta property="og:description" content="Kerala murals, mixed media and Indian traditional art by Lavanya Mugundhan — Katy, Texas.">
+  <meta property="og:url" content="https://twistedmug.github.io/vanamaali/">
+  <meta property="og:image" content="https://twistedmug.github.io/vanamaali/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- ===== Favicon ===== -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- ===== Fonts: elegant serif headings + clean sans body ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- ===== Libraries (CDN) ===== -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ===== Structured data for local search ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Vanamaali By Lavanya",
+    "description": "Kerala mural paintings, mixed media, Indian traditional art, commissioned murals and art classes for children.",
+    "founder": { "@type": "Person", "name": "Lavanya Mugundhan" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Katy", "addressRegion": "TX", "addressCountry": "US" },
+    "sameAs": [
+      "https://www.instagram.com/vanamaali_lavanya/",
+      "https://www.facebook.com/VanamaaliByLavanya/"
+    ]
+  }
+  </script>
+
+  <!-- Google Analytics loads from js/main.js only when an ID is set in js/config.js -->
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER / NAV ================= -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a href="#top" class="brand" aria-label="Vanamaali By Lavanya — home">
+        <img src="images/favicon.svg" alt="" width="34" height="34">
+        <span>Vanamaali <em>by Lavanya</em></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#press">Press</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-label="Introduction">
+      <!-- Slideshow: replace images in images/hero/ (see README) -->
+      <div class="hero-slides" data-parallax>
+        <div class="hero-slide is-active" style="background-image:url('images/hero/hero-1.svg')" role="img" aria-label="Kerala mural painting"></div>
+        <div class="hero-slide" style="background-image:url('images/hero/hero-2.svg')" role="img" aria-label="Mixed media artwork"></div>
+        <div class="hero-slide" style="background-image:url('images/hero/hero-3.svg')" role="img" aria-label="Large wall mural in progress"></div>
+      </div>
+      <div class="hero-veil"></div>
+
+      <div class="hero-content container">
+        <p class="eyebrow" data-aos="fade-down">Katy, Texas</p>
+        <h1 data-aos="fade-up" data-aos-delay="100">
+          <span class="h1-main">Vanamaali</span>
+          <span class="h1-sub">By Lavanya</span>
+        </h1>
+        <p class="tagline" data-aos="fade-up" data-aos-delay="250">
+          Kerala murals, mixed media &amp; Indian traditional art — where temple heritage meets a contemporary hand.
+        </p>
+        <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
+          <a href="#gallery" class="btn btn-gold">View the Gallery</a>
+          <a href="#contact" class="btn btn-ghost">Commission a Piece</a>
+        </div>
+      </div>
+
+      <div class="hero-dots" role="tablist" aria-label="Slides"></div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About"><i class="fa-solid fa-chevron-down"></i></a>
+    </section>
+
+    <!-- Decorative botanical divider (reused below) -->
+    <div class="divider" aria-hidden="true"><img src="images/divider.svg" alt="" width="260" height="40"></div>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <figure class="portrait" data-aos="fade-right">
+          <div class="portrait-frame">
+            <!-- TODO: replace with a real portrait (images/portrait.webp + .jpg) -->
+            <picture>
+              <img src="images/portrait.svg" alt="Portrait of artist Lavanya Mugundhan" loading="lazy" width="600" height="750">
+            </picture>
+          </div>
+          <figcaption>Lavanya Mugundhan, artist &amp; educator</figcaption>
+        </figure>
+
+        <div class="about-text" data-aos="fade-left">
+          <p class="eyebrow">The Artist</p>
+          <h2>A lifelong devotion to art</h2>
+          <p class="lead">
+            Lavanya Mugundhan has drawn and painted since she was a small child. Indian classical
+            art and temple sculpture were her first teachers — her favourite childhood memory is
+            visiting old Indian temples and sketching the intricate carvings inside them.
+          </p>
+          <p>
+            She trained in many art forms and won many competitions at a young age, always working
+            to capture the beauty of the classical tradition while growing her own original style.
+            After moving to the United States, she kept painting, learned American art forms, and
+            began to teach — joining her two passions: art and helping children grow.
+          </p>
+          <p>
+            The road was not always smooth. She balanced work, family and her art, and pushed
+            through moments of doubt with persistence. Today her focus is <strong>Kerala murals</strong> —
+            the luminous, richly outlined mural tradition of Kerala — along with mixed media
+            and large-scale wall murals for homes and temples.
+          </p>
+          <blockquote class="pull-quote">
+            “I have always been fascinated with art since I was a little child.”
+            <cite>— Lavanya, in <a href="https://voyagehouston.com/interview/meet-lavanya-mugundhan-of-katy/" target="_blank" rel="noopener">Voyage Houston</a></cite>
+          </blockquote>
+          <ul class="stat-row">
+            <li><span class="stat-icon"><i class="fa-solid fa-palette"></i></span>Kerala murals &amp; mixed media</li>
+            <li><span class="stat-icon"><i class="fa-solid fa-award"></i></span>Award-winning artist</li>
+            <li><span class="stat-icon"><i class="fa-solid fa-children"></i></span>Teacher of young artists</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><img src="images/divider.svg" alt="" width="260" height="40"></div>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Portfolio</p>
+          <h2>The Gallery</h2>
+          <p class="section-intro">A selection of works. Tap any piece to see it larger.</p>
+        </header>
+
+        <!-- Filter buttons are built from the categories in js/gallery-data.js -->
+        <div class="filters" role="group" aria-label="Filter artwork" data-aos="fade-up"></div>
+
+        <!-- Masonry grid is filled by js/main.js -->
+        <div class="masonry" id="gallery-grid" aria-live="polite"></div>
+        <noscript><p class="center">Please enable JavaScript to view the gallery, or visit
+          <a href="https://www.instagram.com/vanamaali_lavanya/">Instagram</a>.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section services textured" id="services">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">What Vanamaali Offers</p>
+          <h2>Services</h2>
+        </header>
+
+        <div class="service-grid">
+          <article class="service-card" data-aos="fade-up">
+            <div class="service-img"><img src="images/gallery/kerala-mural-1.svg" alt="Kerala mural painting" loading="lazy" width="600" height="450"></div>
+            <div class="service-body">
+              <h3>Kerala Mural Paintings</h3>
+              <p>Original works in the Kerala mural tradition — bold outlines, warm earth and jewel tones, and devotional themes. Available as commissions on canvas.</p>
+            </div>
+          </article>
+
+          <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-img"><img src="images/gallery/wall-mural-1.svg" alt="Large wall mural" loading="lazy" width="600" height="450"></div>
+            <div class="service-body">
+              <h3>Commissioned Wall Murals</h3>
+              <p>Large-scale murals for homes, temples and community spaces — from a full dining-room wall to sacred spaces. Each design is made for the room.</p>
+            </div>
+          </article>
+
+          <article class="service-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-img"><img src="images/gallery/student-1.svg" alt="Children's art class" loading="lazy" width="600" height="450"></div>
+            <div class="service-body">
+              <h3>Art Classes for Children</h3>
+              <p>Classes that teach art forms and techniques and build confidence. Students also get guidance for art competitions — many have entered and won.</p>
+            </div>
+          </article>
+
+          <article class="service-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-img"><img src="images/gallery/mixed-media-1.svg" alt="Mixed media artwork" loading="lazy" width="600" height="450"></div>
+            <div class="service-body">
+              <h3>Mixed Media &amp; Custom Art</h3>
+              <p>Personal pieces in mixed media and Indian traditional styles — for gifts, festivals, and special occasions.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="center" data-aos="fade-up"><a href="#contact" class="btn btn-ruby">Ask about a commission or class</a></p>
+      </div>
+    </section>
+
+    <!-- ================= PRESS ================= -->
+    <section class="section press" id="press">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Press &amp; Recognition</p>
+          <h2>Featured In</h2>
+        </header>
+
+        <article class="press-feature" data-aos="zoom-in">
+          <div class="press-badge">
+            <span class="press-logo">VoyageHouston</span>
+            <span class="press-date">July 29, 2025</span>
+          </div>
+          <div class="press-body">
+            <h3>“Meet Lavanya Mugundhan of Katy”</h3>
+            <p>
+              Voyage Houston’s interview tells Lavanya’s story — from sketching temple sculpture as a child,
+              to teaching art in Texas, to painting Kerala murals and large commissions today.
+              She speaks openly about balancing family and art and about choosing persistence over doubt.
+            </p>
+            <blockquote>“This journey has never been smooth.”</blockquote>
+            <a class="btn btn-gold" href="https://voyagehouston.com/interview/meet-lavanya-mugundhan-of-katy/" target="_blank" rel="noopener">
+              Read the interview <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </article>
+
+        <div class="recognition" data-aos="fade-up">
+          <div class="rec-item"><i class="fa-solid fa-trophy"></i><h4>Competition Awards</h4><p>Many wins since childhood, including an award-winning bluebonnet painting.</p></div>
+          <div class="rec-item"><i class="fa-solid fa-gopuram"></i><h4>Temple Commission</h4><p>Mural work for a local temple.</p></div>
+          <div class="rec-item"><i class="fa-solid fa-star"></i><h4>Student Success</h4><p>Her students have entered and won art competitions.</p></div>
+        </div>
+
+        <!--
+          TESTIMONIALS (optional): add real quotes from clients or parents only, with their permission.
+          Copy this block for each one and remove the "hidden" attribute.
+        -->
+        <div class="testimonials" hidden>
+          <figure class="testimonial">
+            <blockquote>Real client quote here.</blockquote>
+            <figcaption>— Client name, City</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOCIAL FEEDS ================= -->
+    <section class="section social textured" id="social">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Follow Along</p>
+          <h2>From the Studio</h2>
+        </header>
+        <div class="social-grid">
+          <div class="social-col" data-aos="fade-up">
+            <h3><i class="fa-brands fa-instagram"></i> Instagram</h3>
+            <!-- Posts listed in js/config.js (instagramPosts) are embedded here -->
+            <div id="instagram-feed" class="insta-feed"></div>
+          </div>
+          <div class="social-col" data-aos="fade-up" data-aos-delay="150">
+            <h3><i class="fa-brands fa-facebook"></i> Facebook</h3>
+            <!-- Facebook Page Plugin (loads only when visible, to keep the page fast) -->
+            <div class="fb-wrap" id="facebook-feed"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Let’s create something beautiful</h2>
+          <p>For commissions, murals, classes, or questions — send a message and Lavanya will reply soon.</p>
+          <ul class="info-list">
+            <li><i class="fa-solid fa-location-dot"></i><span>Katy, Texas<br><small>Serving Katy &amp; Greater Houston</small></span></li>
+            <!-- TODO: confirm hours with Lavanya -->
+            <li><i class="fa-regular fa-clock"></i><span>By appointment<br><small>Class times shared on request</small></span></li>
+            <li><i class="fa-brands fa-instagram"></i><a href="https://www.instagram.com/vanamaali_lavanya/" target="_blank" rel="noopener">@vanamaali_lavanya</a></li>
+            <li><i class="fa-brands fa-facebook"></i><a href="https://www.facebook.com/VanamaaliByLavanya/" target="_blank" rel="noopener">VanamaaliByLavanya</a></li>
+          </ul>
+        </div>
+
+        <!-- Form posts to Formspree (set formEndpoint in js/config.js). -->
+        <form class="contact-form" id="contact-form" data-aos="fade-left" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="interest">I am interested in</label>
+            <select id="interest" name="interest">
+              <option>Kerala mural painting</option>
+              <option>Wall mural commission</option>
+              <option>Art classes for my child</option>
+              <option>Custom / mixed media piece</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <!-- Honeypot: bots fill this, humans do not see it -->
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn btn-ruby btn-block">Send Message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= NEWSLETTER (optional) ================= -->
+    <section class="newsletter" aria-label="Newsletter">
+      <div class="container newsletter-inner" data-aos="fade-up">
+        <div>
+          <h3>Studio Notes</h3>
+          <p>New work, class openings and festival pieces — a few emails a year.</p>
+        </div>
+        <form id="newsletter-form" class="newsletter-form" novalidate>
+          <label for="nl-email" class="sr-only">Email address</label>
+          <input id="nl-email" name="email" type="email" placeholder="Your email" required>
+          <input type="hidden" name="form" value="newsletter">
+          <button type="submit" class="btn btn-gold">Subscribe</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="brand brand-light"><img src="images/favicon.svg" alt="" width="34" height="34"><span>Vanamaali <em>by Lavanya</em></span></a>
+        <p class="footer-note">Kerala murals, mixed media &amp; Indian traditional art.<br>Katy, Texas.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#press">Press</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Follow</h4>
+        <div class="socials">
+          <a href="https://www.instagram.com/vanamaali_lavanya/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/VanamaaliByLavanya/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Vanamaali By Lavanya · Lavanya Mugundhan. All artwork is the property of the artist.</p>
+      <a href="#top" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Artwork viewer" hidden>
+    <button class="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lb-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+    <figure class="lb-figure">
+      <img class="lb-img" alt="">
+      <figcaption class="lb-caption"></figcaption>
+    </figure>
+    <button class="lb-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/gallery-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
