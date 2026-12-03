@@ -116,6 +116,26 @@
     });
 
     initLightbox(items, grid);
+
+    // Masonry: give each piece a row span matching its image's shape (grid rows are 4px)
+    const layout = () => {
+      const cs = getComputedStyle(grid);
+      const cols = cs.gridTemplateColumns.split(" ").length;
+      const gap = parseFloat(cs.columnGap) || 0;
+      const row = parseFloat(cs.gridAutoRows) || 4;
+      const colW = (grid.clientWidth - gap * (cols - 1)) / cols;
+      $$(".art", grid).forEach((card) => {
+        const item = items[card.dataset.index];
+        const ratio = (item.h || 600) / (item.w || 600);
+        const span = cols > 1 && ratio < 0.5 ? 2 : 1;          // very wide pieces span two columns
+        const width = colW * span + gap * (span - 1);
+        card.style.gridColumnEnd = `span ${span}`;
+        card.style.gridRowEnd = `span ${Math.ceil((width * ratio + gap) / row)}`;
+      });
+    };
+    layout();
+    let t;
+    window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(layout, 120); });
   }
 
   function fullSrc(item) { return `${item.src}.${item.ext || "jpg"}`; }

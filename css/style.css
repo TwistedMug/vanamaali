@@ -198,12 +198,14 @@ p { margin: 0 0 1.1em; }
 .filters button:hover { border-color: var(--gold); color: var(--ink); }
 .filters button[aria-pressed="true"] { background: var(--emerald); border-color: var(--emerald); color: var(--cream); }
 
-/* CSS-columns masonry: no library, works everywhere */
-.masonry { columns: 1; column-gap: 1.25rem; }
-@media (min-width: 560px) { .masonry { columns: 2; } }
-@media (min-width: 980px) { .masonry { columns: 3; } }
+/* Masonry that reads left-to-right in gallery-data.js order.
+   Grid rows are 4px; js/main.js gives each piece a row span from its image size
+   (and lets very wide pieces span two columns). Without JS it is a plain grid. */
+.masonry { --gap: .75rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap); grid-auto-rows: 4px; grid-auto-flow: dense; align-items: start; }
+@media (min-width: 560px) { .masonry { --gap: 1.25rem; } }
+@media (min-width: 980px) { .masonry { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .art {
-  break-inside: avoid; margin: 0 0 1.25rem; position: relative; overflow: hidden; cursor: zoom-in;
+  margin: 0; position: relative; overflow: hidden; cursor: zoom-in;
   border-radius: var(--radius); background: var(--cream-2); box-shadow: 0 4px 14px rgba(42, 33, 27, .08);
   transition: opacity .4s, transform .4s var(--ease);
 }
@@ -219,6 +221,11 @@ p { margin: 0 0 1.1em; }
 .art figcaption strong { display: block; font-family: var(--font-head); font-size: 1.3rem; font-weight: 600; }
 .art figcaption span { font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-light); }
 @media (hover: none) { .art figcaption { transform: none; } }
+@media (max-width: 559px) { /* two narrow columns on phones: compact captions */
+  .art figcaption { padding: 1.6rem .7rem .6rem; }
+  .art figcaption strong { font-size: 1rem; line-height: 1.2; }
+  .art figcaption span { display: none; }
+}
 
 /* ---------- 9. Services ---------- */
 .service-grid { display: grid; gap: 1.75rem; margin-bottom: 3rem; }
@@ -250,6 +257,11 @@ p { margin: 0 0 1.1em; }
 .press-body blockquote { margin: 0 0 1.8rem; font-family: var(--font-head); font-style: italic; font-size: 1.5rem; color: var(--cream); }
 @media (min-width: 800px) { .press-feature { grid-template-columns: 1fr 2fr; } }
 
+.press-note { max-width: 960px; margin: -1.5rem auto 3rem; padding: 1.8rem clamp(1.5rem, 4vw, 3rem); background: var(--cream); border: 1px solid rgba(194, 154, 75, .5); border-left: 4px solid var(--gold); border-radius: var(--radius); }
+.press-note-source { font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--terracotta-text); margin-bottom: .5rem; }
+.press-note-name { font-weight: 500; }
+.press-note h3 { font-size: 1.7rem; margin-bottom: .5rem; }
+.press-note p:last-child { margin: 0; color: var(--ink-soft); }
 .recognition { display: grid; gap: 1.5rem; }
 @media (min-width: 760px) { .recognition { grid-template-columns: repeat(3, 1fr); } }
 .rec-item { text-align: center; padding: 2rem 1.5rem; border-top: 2px solid var(--gold); }
