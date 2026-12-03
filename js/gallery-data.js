@@ -12,17 +12,14 @@
      alt       short description for screen readers and Google
      w, h      image size in pixels (prevents layout jump while loading)
    ========================================================================== */
-window.GALLERY_CATEGORIES = ["Kerala Murals", "Mixed Media", "Wall Murals", "Traditional", "Student Work"];
+window.GALLERY_CATEGORIES = ["Kerala Murals", "Mixed Media", "Wall Murals", "Traditional", "Student Work", "Exhibitions"];
 
-/* The entries below are PLACEHOLDERS. Replace them with Lavanya's real photos. */
+/* TEMPORARY: these photos were taken from Instagram (max 640px), so they are small.
+   Replace each with Lavanya's original file when available — same file name keeps the entry working. */
 window.GALLERY_ITEMS = [
-  { src: "images/gallery/kerala-mural-1", ext: "svg", title: "Divine Melody",        category: "Kerala Murals", alt: "Kerala mural of a deity with flute",           w: 600, h: 800 },
-  { src: "images/gallery/mixed-media-1",  ext: "svg", title: "Lotus Pond",           category: "Mixed Media",   alt: "Mixed media lotus artwork",                    w: 600, h: 450 },
-  { src: "images/gallery/wall-mural-1",   ext: "svg", title: "Dining Room Mural",    category: "Wall Murals",   alt: "Large floral wall mural in a home",            w: 600, h: 450 },
-  { src: "images/gallery/traditional-1",  ext: "svg", title: "Temple Peacock",       category: "Traditional",   alt: "Traditional Indian peacock painting",          w: 600, h: 750 },
-  { src: "images/gallery/kerala-mural-2", ext: "svg", title: "Ammā",                 category: "Kerala Murals", alt: "Kerala mural of a goddess in prayer",          w: 600, h: 700 },
-  { src: "images/gallery/student-1",      ext: "svg", title: "Young Artists",        category: "Student Work",  alt: "Paintings made by children in art class",      w: 600, h: 450 },
-  { src: "images/gallery/mixed-media-2",  ext: "svg", title: "Texas Bluebonnets",    category: "Mixed Media",   alt: "Award-winning bluebonnet painting",            w: 600, h: 600 },
-  { src: "images/gallery/traditional-2",  ext: "svg", title: "Kolam Garden",         category: "Traditional",   alt: "Traditional pattern artwork",                  w: 600, h: 600 },
-  { src: "images/gallery/wall-mural-2",   ext: "svg", title: "Temple Wall Commission", category: "Wall Murals", alt: "Mural painted for a local temple",             w: 600, h: 800 }
+  { src: "images/gallery/krishna-balarama-kerala-mural", title: "Krishna & Balarama",   category: "Kerala Murals", alt: "Kerala mural of Krishna and Balarama standing beside a white cow under a tree", w: 361, h: 640 },
+  { src: "images/gallery/vishnu-kerala-mural",           title: "Vishnu",               category: "Kerala Murals", alt: "Kerala mural of Lord Vishnu holding a conch and discus, on an orange ground, displayed on an easel", w: 330, h: 531 },
+  { src: "images/gallery/krishna-lotus-kerala-mural",    title: "Krishna on a Lotus",   category: "Kerala Murals", alt: "Kerala-style painting of a smiling blue Krishna seated on a lotus, with a background of colourful dots", w: 345, h: 640 },
+  { src: "images/gallery/mural-sketch",                  title: "Mural Sketch",         category: "Kerala Murals", alt: "Pencil line drawing of a parrot among scrolling flowers and leaves, the first stage of a mural", w: 640, h: 640 },
+  { src: "images/gallery/exhibition",                    title: "At the Exhibition",    category: "Exhibitions",   alt: "Visitors at a gallery exhibition looking at a framed painting on a white wall", w: 361, h: 482 }
 ];
