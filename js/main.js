@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Vanamaali By Lavanya — site behaviour
+   Vanamaali by Lavanya’s Art — site behaviour
    Plain JavaScript, no build step. Each feature is a small function.
    ========================================================================== */
 (function () {
@@ -215,7 +215,7 @@
       const width = Math.min(500, Math.max(280, Math.floor(wrap.clientWidth)));
       const src = "https://www.facebook.com/plugins/page.php?href=" + encodeURIComponent(CFG.facebookPageUrl) +
         `&tabs=timeline&width=${width}&height=560&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true`;
-      wrap.innerHTML = `<iframe title="Vanamaali By Lavanya on Facebook" src="${src}" width="${width}" height="560" loading="lazy" allow="encrypted-media"></iframe>`;
+      wrap.innerHTML = `<iframe title="Vanamaali by Lavanya’s Art on Facebook" src="${src}" width="${width}" height="560" loading="lazy" allow="encrypted-media"></iframe>`;
     });
   }
 

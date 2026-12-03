@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Vanamaali By Lavanya — main stylesheet
+   Vanamaali by Lavanya’s Art — main stylesheet
    Mobile-first. Sections in page order.
    ========================================================================== */
 
@@ -103,7 +103,7 @@ p { margin: 0 0 1.1em; }
 }
 .site-header.scrolled { background: rgba(248, 241, 228, .94); backdrop-filter: blur(8px); box-shadow: 0 1px 0 rgba(194, 154, 75, .35); }
 .nav { display: flex; align-items: center; justify-content: space-between; }
-.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; font-family: var(--font-head); font-size: 1.55rem; font-weight: 700; color: var(--cream); }
+.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; font-family: var(--font-head); font-size: clamp(1.05rem, 5vw, 1.55rem); font-weight: 700; color: var(--cream); white-space: nowrap; }
 .brand em { font-weight: 500; color: var(--gold-light); }
 .site-header.scrolled .brand { color: var(--emerald-deep); }
 .site-header.scrolled .brand em { color: var(--gold-text); }

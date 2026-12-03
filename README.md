@@ -1,4 +1,4 @@
-# Vanamaali By Lavanya — Website
+# Vanamaali by Lavanya’s Art — Website
 
 Artist portfolio for **Lavanya Mugundhan** (Kerala murals, mixed media, Indian traditional art, art classes) in Katy, Texas.
 
