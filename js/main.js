@@ -278,8 +278,10 @@
   /* ---------- "Ask about…" links pre-select the matching enquiry type ---------- */
   function initInterestLinks() {
     const select = $("#interest");
+    const topic = $("#fallback-topic"); // shown while the form is not connected
     $$("[data-interest]").forEach((a) => a.addEventListener("click", () => {
       if (select) select.value = a.dataset.interest;
+      if (topic) topic.textContent = a.dataset.topic || a.dataset.interest.toLowerCase();
     }));
   }
 
