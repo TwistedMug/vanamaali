@@ -257,7 +257,9 @@ p { margin: 0 0 1.1em; }
 .press-body blockquote { margin: 0 0 1.8rem; font-family: var(--font-head); font-style: italic; font-size: 1.5rem; color: var(--cream); }
 @media (min-width: 800px) { .press-feature { grid-template-columns: 1fr 2fr; } }
 
-.press-note { max-width: 960px; margin: -1.5rem auto 3rem; padding: 1.8rem clamp(1.5rem, 4vw, 3rem); background: var(--cream); border: 1px solid rgba(194, 154, 75, .5); border-left: 4px solid var(--gold); border-radius: var(--radius); }
+.press-note { max-width: 960px; margin: -1.5rem auto 3rem; padding: 1.8rem clamp(1.5rem, 4vw, 3rem); background: var(--cream); border: 1px solid rgba(194, 154, 75, .5); border-left: 4px solid var(--gold); border-radius: var(--radius); display: grid; gap: 1.5rem; align-items: center; }
+.press-note-img { width: 100%; border-radius: 2px; box-shadow: var(--shadow); }
+@media (min-width: 760px) { .press-note { grid-template-columns: 2fr 3fr; } }
 .press-note-source { font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--terracotta-text); margin-bottom: .5rem; }
 .press-note-name { font-weight: 500; }
 .press-note h3 { font-size: 1.7rem; margin-bottom: .5rem; }
