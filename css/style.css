@@ -105,6 +105,9 @@ p { margin: 0 0 1.1em; }
 .nav { display: flex; align-items: center; justify-content: space-between; }
 .brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; font-family: var(--font-head); font-size: clamp(1.05rem, 5vw, 1.55rem); font-weight: 700; color: var(--cream); white-space: nowrap; }
 .brand em { font-weight: 500; color: var(--gold-light); }
+.brand-logo { width: 44px; height: 44px; flex: none; border-radius: 50%; box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
+.brand-logo-lg { width: 72px; height: 72px; }
+@media (max-width: 359px) { .brand-logo { width: 36px; height: 36px; } }
 .site-header.scrolled .brand { color: var(--emerald-deep); }
 .site-header.scrolled .brand em { color: var(--gold-text); }
 

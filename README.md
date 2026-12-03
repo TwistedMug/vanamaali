@@ -21,7 +21,7 @@ vanamaali/
 │   ├── hero/               ← 3 hero slideshow images
 │   ├── gallery/            ← artwork photos
 │   ├── portrait.svg        ← About photo (placeholder)
-│   ├── favicon.svg, apple-touch-icon.png, og-image.jpg, divider.svg
+│   ├── logo.png, logo-badge*.png, favicon.png, apple-touch-icon.png, og-image.jpg, divider.svg
 ├── tools/optimize_images.py← resize + convert photos to WebP/JPG
 ├── robots.txt, sitemap.xml, .nojekyll, .gitignore
 ```

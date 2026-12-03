@@ -98,7 +98,7 @@
       grid.appendChild(fig);
     });
 
-    // "All" shows the first PREVIEW pieces until "Show all works" is pressed;
+    // "All" shows the first PREVIEW pieces until "See more" is pressed;
     // a category filter always shows every piece in that category.
     const PREVIEW = 12;
     let current = "All";
@@ -106,9 +106,18 @@
     const more = document.createElement("button");
     more.type = "button";
     more.className = "btn btn-outline gallery-more";
-    more.textContent = `Show all ${items.length} works`;
+    more.textContent = "See more";
     more.setAttribute("aria-controls", "gallery-grid");
     grid.after(more);
+    // Once everything here is shown, point to Instagram for the rest of her work
+    const insta = document.createElement("a");
+    insta.className = "btn btn-outline gallery-more";
+    insta.href = CFG.instagramUrl || "https://www.instagram.com/vanamaali_lavanya/";
+    insta.target = "_blank";
+    insta.rel = "noopener";
+    insta.innerHTML = 'See more on Instagram <i class="fa-solid fa-arrow-up-right-from-square"></i>';
+    insta.hidden = true;
+    more.after(insta);
 
     // Collapsed: every piece is laid out, but the grid is clipped just below the
     // first PREVIEW pieces, so the columns end evenly behind a fade.
@@ -121,6 +130,7 @@
       });
       const collapsed = current === "All" && !expanded;
       more.hidden = !collapsed;
+      insta.hidden = collapsed;
       grid.classList.toggle("is-clipped", collapsed);
       grid.style.maxHeight = "";
       if (!collapsed) return;
