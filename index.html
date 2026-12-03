@@ -98,21 +98,22 @@
       <div class="hero-veil"></div>
 
       <div class="hero-content container">
-        <p class="eyebrow" data-aos="fade-down">Katy, Texas</p>
-        <h1 data-aos="fade-up" data-aos-delay="100">
+        <!-- Hero text shows immediately (no scroll animation) so it is readable on first paint -->
+        <p class="eyebrow">Katy, Texas</p>
+        <h1>
           <span class="h1-main">Vanamaali</span>
           <span class="h1-sub">By Lavanya</span>
         </h1>
-        <p class="tagline" data-aos="fade-up" data-aos-delay="250">
+        <p class="tagline">
           Kerala murals, mixed media &amp; Indian traditional art — where temple heritage meets a contemporary hand.
         </p>
-        <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
+        <div class="hero-actions">
           <a href="#gallery" class="btn btn-gold">View the Gallery</a>
-          <a href="#contact" class="btn btn-ghost">Commission a Piece</a>
+          <a href="#contact" class="btn btn-ruby" data-interest="Kerala mural painting">Commission a Piece</a>
         </div>
       </div>
 
-      <div class="hero-dots" role="tablist" aria-label="Slides"></div>
+      <div class="hero-dots" role="group" aria-label="Choose slide"></div>
       <a href="#about" class="scroll-cue" aria-label="Scroll to About"><i class="fa-solid fa-chevron-down"></i></a>
     </section>
 
@@ -292,7 +293,7 @@
             <div id="instagram-feed" class="insta-feed"></div>
           </div>
           <div class="social-col" data-aos="fade-up" data-aos-delay="150">
-            <h3><i class="fa-brands fa-facebook"></i> Facebook</h3>
+            <h3><i class="fa-brands fa-facebook"></i> Facebook <small class="social-alias">· “Lavanya’s Art”</small></h3>
             <!-- Facebook Page Plugin (loads only when visible, to keep the page fast) -->
             <div class="fb-wrap" id="facebook-feed"></div>
           </div>
@@ -314,6 +315,14 @@
             <li><i class="fa-brands fa-instagram"></i><a href="https://www.instagram.com/vanamaali_lavanya/" target="_blank" rel="noopener">@vanamaali_lavanya</a></li>
             <li><i class="fa-brands fa-facebook"></i><a href="https://www.facebook.com/VanamaaliByLavanya/" target="_blank" rel="noopener">VanamaaliByLavanya</a></li>
           </ul>
+        </div>
+
+        <!-- Shown instead of the form while formEndpoint in js/config.js is empty -->
+        <div class="contact-form form-fallback" id="form-fallback" hidden>
+          <h3>Send Lavanya a message</h3>
+          <p>The quickest way to reach Lavanya about a commission, a mural or classes is a direct message.</p>
+          <a class="btn btn-ruby btn-block" href="https://ig.me/m/vanamaali_lavanya" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Message on Instagram</a>
+          <a class="btn btn-outline btn-block" href="https://m.me/VanamaaliByLavanya" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-messenger"></i> Message on Facebook</a>
         </div>
 
         <!-- Form posts to Formspree (set formEndpoint in js/config.js). -->
@@ -349,7 +358,8 @@
     </section>
 
     <!-- ================= NEWSLETTER (optional) ================= -->
-    <section class="newsletter" aria-label="Newsletter">
+    <!-- Hidden by js/main.js until formEndpoint is set in js/config.js -->
+    <section class="newsletter" id="newsletter" aria-label="Newsletter">
       <div class="container newsletter-inner" data-aos="fade-up">
         <div>
           <h3>Studio Notes</h3>
@@ -359,7 +369,7 @@
           <label for="nl-email" class="sr-only">Email address</label>
           <input id="nl-email" name="email" type="email" placeholder="Your email" required>
           <input type="hidden" name="form" value="newsletter">
-          <button type="submit" class="btn btn-gold">Subscribe</button>
+          <button type="submit" class="btn btn-ghost">Subscribe</button>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>

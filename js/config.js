@@ -6,6 +6,8 @@ window.SITE_CONFIG = {
   // Contact form + newsletter. Make a free form at https://formspree.io,
   // then paste its endpoint, e.g. "https://formspree.io/f/abcdwxyz".
   // Messages go to the email address you sign up with.
+  // While this is empty, the contact form is replaced by Instagram/Facebook
+  // message buttons and the newsletter section is hidden.
   formEndpoint: "",
 
   // Google Analytics 4 Measurement ID, e.g. "G-XXXXXXXXXX". Empty = no tracking.

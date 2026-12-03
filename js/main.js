@@ -41,18 +41,18 @@
 
     const show = (i) => {
       slides[current].classList.remove("is-active");
-      dotsWrap.children[current].setAttribute("aria-selected", "false");
+      dotsWrap.children[current].setAttribute("aria-pressed", "false");
       current = (i + slides.length) % slides.length;
       slides[current].classList.add("is-active");
-      dotsWrap.children[current].setAttribute("aria-selected", "true");
+      dotsWrap.children[current].setAttribute("aria-pressed", "true");
     };
     const start = () => { if (!reduceMotion) timer = setInterval(() => show(current + 1), CFG.heroInterval || 6000); };
 
     slides.forEach((_, i) => {
       const dot = document.createElement("button");
-      dot.setAttribute("role", "tab");
-      dot.setAttribute("aria-label", "Slide " + (i + 1));
-      dot.setAttribute("aria-selected", i === 0 ? "true" : "false");
+      dot.type = "button";
+      dot.setAttribute("aria-label", "Show slide " + (i + 1));
+      dot.setAttribute("aria-pressed", i === 0 ? "true" : "false");
       dot.addEventListener("click", () => { clearInterval(timer); show(i); start(); });
       dotsWrap.appendChild(dot);
     });
@@ -221,6 +221,14 @@
 
   /* ---------- Forms (contact + newsletter) via Formspree ---------- */
   function initForms() {
+    // Until a Formspree endpoint is set, show direct-message buttons instead of forms that cannot send.
+    if (!CFG.formEndpoint) {
+      $("#contact-form").hidden = true;
+      $("#form-fallback").hidden = false;
+      $("#newsletter").hidden = true;
+      console.warn("Forms hidden: set SITE_CONFIG.formEndpoint in js/config.js (see README).");
+      return;
+    }
     wireForm($("#contact-form"), "Thank you! Your message was sent. Lavanya will reply soon.");
     wireForm($("#newsletter-form"), "You are subscribed. Thank you!");
   }
@@ -267,6 +275,14 @@
     });
   }
 
+  /* ---------- "Ask about…" links pre-select the matching enquiry type ---------- */
+  function initInterestLinks() {
+    const select = $("#interest");
+    $$("[data-interest]").forEach((a) => a.addEventListener("click", () => {
+      if (select) select.value = a.dataset.interest;
+    }));
+  }
+
   /* ---------- Google Analytics 4 (only if an ID is set) ---------- */
   function initAnalytics() {
     const id = CFG.gaMeasurementId;
@@ -308,6 +324,7 @@
     initInstagram();
     initFacebook();
     initForms();
+    initInterestLinks();
     initAnalytics();
     if (window.AOS) AOS.init({ duration: 900, easing: "ease-out-cubic", once: true, offset: 60, disable: reduceMotion });
   });
