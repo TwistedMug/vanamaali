@@ -215,7 +215,7 @@ p { margin: 0 0 1.1em; }
 .art.is-hidden { display: none; }
 .masonry { position: relative; }
 .masonry.is-clipped { overflow: hidden; -webkit-mask-image: linear-gradient(#000 calc(100% - 140px), transparent); mask-image: linear-gradient(#000 calc(100% - 140px), transparent); }
-.gallery-more { display: flex; margin: 1rem auto 0; }
+.gallery-more { display: flex; width: fit-content; margin: 1rem auto 0; }
 .gallery-more[hidden] { display: none; }
 .art img { width: 100%; transition: transform .8s var(--ease); }
 .art:hover img, .art:focus-visible img { transform: scale(1.05); }

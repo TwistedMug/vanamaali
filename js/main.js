@@ -115,7 +115,8 @@
     insta.href = CFG.instagramUrl || "https://www.instagram.com/vanamaali_lavanya/";
     insta.target = "_blank";
     insta.rel = "noopener";
-    insta.innerHTML = 'See more on Instagram <i class="fa-solid fa-arrow-up-right-from-square"></i>';
+    insta.innerHTML = 'See more on Instagram <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>';
+    insta.setAttribute("aria-label", "See more on Instagram (opens in a new tab)");
     insta.hidden = true;
     more.after(insta);
 
