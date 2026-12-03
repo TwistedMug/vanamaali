@@ -98,6 +98,45 @@
       grid.appendChild(fig);
     });
 
+    // "All" shows the first PREVIEW pieces until "Show all works" is pressed;
+    // a category filter always shows every piece in that category.
+    const PREVIEW = 12;
+    let current = "All";
+    let expanded = items.length <= PREVIEW;
+    const more = document.createElement("button");
+    more.type = "button";
+    more.className = "btn btn-outline gallery-more";
+    more.textContent = `Show all ${items.length} works`;
+    more.setAttribute("aria-controls", "gallery-grid");
+    grid.after(more);
+
+    // Collapsed: every piece is laid out, but the grid is clipped just below the
+    // first PREVIEW pieces, so the columns end evenly behind a fade.
+    const apply = () => {
+      const cards = $$(".art", grid);
+      cards.forEach((card) => {
+        card.classList.toggle("is-hidden", current !== "All" && card.dataset.category !== current);
+        card.inert = false;
+        card.removeAttribute("aria-hidden");
+      });
+      const collapsed = current === "All" && !expanded;
+      more.hidden = !collapsed;
+      grid.classList.toggle("is-clipped", collapsed);
+      grid.style.maxHeight = "";
+      if (!collapsed) return;
+      const clipY = Math.max(...cards.slice(0, PREVIEW).map((c) => c.offsetTop + c.offsetHeight)) + 110; // room for the fade
+      grid.style.maxHeight = `${clipY}px`;
+      cards.forEach((card) => {               // cut-off pieces stay out of tab order and screen readers
+        if (card.offsetTop + card.offsetHeight > clipY + 1) { card.inert = true; card.setAttribute("aria-hidden", "true"); }
+      });
+    };
+    more.addEventListener("click", () => {
+      expanded = true;
+      apply();
+      const next = $$(".art", grid)[PREVIEW];   // move keyboard focus to the first newly shown piece
+      if (next) next.focus({ preventScroll: true });
+    });
+
     // Filter buttons: "All" + each category that has at least one item
     const used = cats.filter((c) => items.some((i) => i.category === c));
     ["All", ...used].forEach((cat, i) => {
@@ -108,9 +147,8 @@
       b.addEventListener("click", () => {
         $$("button", filterBar).forEach((x) => x.setAttribute("aria-pressed", "false"));
         b.setAttribute("aria-pressed", "true");
-        $$(".art", grid).forEach((card) => {
-          card.classList.toggle("is-hidden", cat !== "All" && card.dataset.category !== cat);
-        });
+        current = cat;
+        apply();
       });
       filterBar.appendChild(b);
     });
@@ -134,8 +172,9 @@
       });
     };
     layout();
+    apply();
     let t;
-    window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(layout, 120); });
+    window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { layout(); apply(); }, 120); });
   }
 
   function fullSrc(item) { return `${item.src}.${item.ext || "jpg"}`; }
