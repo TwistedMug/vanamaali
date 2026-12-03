@@ -74,6 +74,8 @@
         <img class="brand-logo" src="images/logo-badge.png" alt="" width="44" height="44">
         <span>Vanamaali <em>by Lavanya’s Art</em></span>
       </a>
+      <!-- Phones: contact stays one tap away (hidden once the full menu shows) -->
+      <a href="#contact" class="nav-contact" aria-label="Contact Lavanya"><i class="fa-regular fa-comment-dots" aria-hidden="true"></i></a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -93,10 +95,9 @@
     <section class="hero" aria-label="Introduction">
       <!-- Slideshow: replace images in images/hero/ (see README) -->
       <div class="hero-slides" data-parallax>
-        <div class="hero-slide is-active" style="background-image:url('images/hero/hero-0.jpg')" role="img" aria-label="Lavanya's finished Kerala mural of Krishna's stories, the first Kerala mural in Texas"></div>
-        <div class="hero-slide" style="background-image:url('images/hero/hero-1.jpg')" role="img" aria-label="Lavanya beside her painting of Sri Sharadhambal enthroned between two white swans"></div>
-        <div class="hero-slide" style="background-image:url('images/hero/hero-2.jpg')" role="img" aria-label="Lippan mirror-work mandala"></div>
-        <div class="hero-slide" style="background-image:url('images/hero/hero-3.jpg')" role="img" aria-label="Painting of Radha and Krishna with a white cow under a starry sky"></div>
+        <div class="hero-slide is-active" style="background-image:url('images/hero/hero-1.jpg')" role="img" aria-label="Painting of Radha and Krishna with a white cow under a starry sky"></div>
+        <div class="hero-slide" style="background-image:url('images/hero/hero-2.jpg')" role="img" aria-label="Painting of Krishna dancing among peacocks"></div>
+        <div class="hero-slide" style="background-image:url('images/hero/hero-3.jpg')" role="img" aria-label="Lippan mirror-work mandala"></div>
       </div>
       <div class="hero-veil"></div>
 
@@ -165,6 +166,25 @@
             <li><span class="stat-icon"><i class="fa-solid fa-children"></i></span>Teacher of young artists</li>
           </ul>
         </div>
+      </div>
+
+      <!-- Process and event photos live here, so the gallery shows finished work only -->
+      <div class="container behind" data-aos="fade-up">
+        <h3 class="behind-title">Behind the work</h3>
+        <ul class="behind-grid">
+          <li><figure>
+            <picture><source srcset="images/gallery/painting-the-mural.webp" type="image/webp"><img src="images/gallery/painting-the-mural.jpg" alt="Lavanya beside the Krishna mural in progress, with scaffolding in front of the wall" loading="lazy" width="1600" height="1200"></picture>
+            <figcaption>Painting Texas’s first Kerala mural</figcaption>
+          </figure></li>
+          <li><figure>
+            <picture><source srcset="images/gallery/painting-temple-mural.webp" type="image/webp"><img src="images/gallery/painting-temple-mural.jpg" alt="Three people painting the cows-and-lotuses mural at the Ashtalakshmi Temple, with the outlines still white" loading="lazy" width="1024" height="768"></picture>
+            <figcaption>The Ashtalakshmi Temple mural in progress</figcaption>
+          </figure></li>
+          <li><figure>
+            <picture><source srcset="images/gallery/art-fair-booth.webp" type="image/webp"><img src="images/gallery/art-fair-booth.jpg" alt="Lavanya at her Vanamaali by Lavanya’s Art booth with Kerala murals, mandalas and hand-painted saris on display" loading="lazy" width="1600" height="1200"></picture>
+            <figcaption>At an art fair with her work</figcaption>
+          </figure></li>
+        </ul>
       </div>
     </section>
 

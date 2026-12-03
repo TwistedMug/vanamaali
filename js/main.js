@@ -166,6 +166,12 @@
 
     initLightbox(items, grid);
 
+    // Phones: drop the right-edge fade once the swipeable filter row is scrolled to its end
+    const edge = () => filterBar.classList.toggle("at-end", filterBar.scrollLeft + filterBar.clientWidth >= filterBar.scrollWidth - 4);
+    filterBar.addEventListener("scroll", edge, { passive: true });
+    window.addEventListener("resize", edge);
+    edge();
+
     // Masonry: give each piece a row span matching its image's shape (grid rows are 4px)
     const layout = () => {
       const cs = getComputedStyle(grid);
